@@ -61,3 +61,5 @@ high_risk_paths:
 repos:
 - name: valxel-eval/tnote-web
   role: bff
+- name: valxel-eval/tnote-home
+  role: consumer

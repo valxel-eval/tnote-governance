@@ -58,3 +58,6 @@ approvers:
 high_risk_paths:
 - src/auth/
 - migrations/
+repos:
+- name: valxel-eval/tnote-web
+  role: bff

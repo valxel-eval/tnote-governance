@@ -29,7 +29,9 @@ budget_shares:
   build: 35
   fixes: 15
   release: 5
-repos: []
+repos:
+- name: valxel-eval/tnote-home
+  role: consumer
 # Single-developer eval (Matt 2026-12-02, on-ivs3w.5): one critic/fix loop, express by default
 # (no discovery, no UX design, G4 approves spec + architecture together).
 max_loops: 1

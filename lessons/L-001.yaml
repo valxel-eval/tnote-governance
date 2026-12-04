@@ -1,0 +1,7 @@
+id: L-001
+phase: spec
+text: Cite constitution articles as bare ids (for example VX-5) with no colon or other punctuation attached,
+  so each reference can be matched exactly in the finished spec.
+check: true
+sources:
+- TNOTE-FEAT-7 ESCALATION:SPEC resolved by elmpp

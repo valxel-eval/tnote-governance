@@ -1,0 +1,7 @@
+id: L-002
+phase: architecture
+text: Write the Depends on and Threats lists as flat, single-line bullets with no nested sub-bullets,
+  so each dependency or boundary reads as one item.
+check: true
+sources:
+- TNOTE-FEAT-7 ESCALATION:ARCHITECTURE resolved by elmpp

@@ -1,0 +1,8 @@
+id: L-005
+phase: operate
+text: In an operate report, give release-day readouts their own dated section. For each metric, state
+  what the release-day measurement can and cannot observe, plus side effects and owned follow-ups. Later
+  readouts (for example 7, 30 and 90 days) are listed as planned, not filled in early.
+check: true
+sources:
+- TNOTE-FEAT-7 ESCALATION:OPERATE resolved by elmpp

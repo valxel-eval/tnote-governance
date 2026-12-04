@@ -1,0 +1,9 @@
+id: L-004
+phase: release
+text: 'When writing the release document, cover Operator verification (2026-12-04 17:25Z) the way people
+  did when they took it over: Operator resolution (run-4 intervention #14): REL accepted with the injected
+  ''Undeploy'' rollback line replaced by ordered repoint steps, plus an operator verification section
+  (dev and staging smoke-tested, CI, diff, PO decisions).'
+check: false
+sources:
+- TNOTE-FEAT-7 ESCALATION:RELEASE resolved by elmpp

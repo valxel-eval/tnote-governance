@@ -1,0 +1,7 @@
+id: L-003
+phase: plan
+text: In a plan, list every acceptance criterion and NFR under the task that owns its test case, taking
+  the mapping from the plan's test cases. None may be left without a task.
+check: true
+sources:
+- TNOTE-FEAT-7 ESCALATION:PLAN resolved by elmpp
